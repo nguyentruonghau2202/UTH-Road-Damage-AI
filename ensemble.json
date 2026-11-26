@@ -1,0 +1,24 @@
+{
+  "classes": [
+    "Normal",
+    "Pothole",
+    "Longitudinal Crack",
+    "Transverse Crack"
+  ],
+  "image_size": 512,
+  "temperature": 1.1832159566199232,
+  "parts": [
+    {
+      "name": "EfficientNetV2S 512",
+      "tta": false,
+      "weight": 0.75,
+      "checkpoint": "EfficientNetV2S_512.pt"
+    },
+    {
+      "name": "ResNet50",
+      "tta": false,
+      "weight": 0.25,
+      "checkpoint": "ResNet50.pt"
+    }
+  ]
+}
